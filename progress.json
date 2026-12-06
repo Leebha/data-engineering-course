@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 5,
-  "current_day": 4,
-  "latest_title": "数据生命周期",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-04",
-  "updated_at": "2026-12-06T02:12:01+08:00",
+  "published_lessons": 6,
+  "current_day": 5,
+  "latest_title": "批流架构（含 Lambda/Kappa 对比）",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-05",
+  "updated_at": "2026-12-07T02:13:36+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
