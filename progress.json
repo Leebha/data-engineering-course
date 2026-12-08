@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 7,
-  "current_day": 6,
-  "latest_title": "技术栈与选型概览",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-06",
-  "updated_at": "2026-12-08T02:13:08+08:00",
+  "published_lessons": 8,
+  "current_day": 7,
+  "latest_title": "业务案例：从 POI/销售/客流到候选点预测",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-07",
+  "updated_at": "2026-12-09T02:10:13+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
