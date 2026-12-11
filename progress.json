@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 10,
-  "current_day": 9,
-  "latest_title": "CDC 变更数据捕获",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-09",
-  "updated_at": "2026-12-11T02:04:37+08:00",
+  "published_lessons": 11,
+  "current_day": 10,
+  "latest_title": "日志采集",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-10",
+  "updated_at": "2026-12-12T02:13:25+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
