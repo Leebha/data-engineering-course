@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 15,
-  "current_day": 14,
-  "latest_title": "Schema 演进",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-14",
-  "updated_at": "2026-12-16T02:02:43+08:00",
+  "published_lessons": 16,
+  "current_day": 15,
+  "latest_title": "关系数据库与 SQL 基础",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-15",
+  "updated_at": "2026-12-17T02:10:40+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
