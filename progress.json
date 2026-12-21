@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 20,
-  "current_day": 19,
-  "latest_title": "分区设计",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-19",
-  "updated_at": "2026-12-21T02:12:51+08:00",
+  "published_lessons": 21,
+  "current_day": 20,
+  "latest_title": "索引结构",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-20",
+  "updated_at": "2026-12-22T02:07:34+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
