@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 23,
-  "current_day": 22,
-  "latest_title": "ODS/DWD/DWS/ADS 分层",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-22",
-  "updated_at": "2026-12-24T02:07:54+08:00",
+  "published_lessons": 24,
+  "current_day": 23,
+  "latest_title": "维度建模（含 SCD 缓慢变化维、一致性维度）",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-23",
+  "updated_at": "2026-12-25T02:15:13+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
