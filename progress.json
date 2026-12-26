@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 25,
-  "current_day": 24,
-  "latest_title": "事实表与维度表",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-24",
-  "updated_at": "2026-12-26T02:09:55+08:00",
+  "published_lessons": 26,
+  "current_day": 25,
+  "latest_title": "星型模型与雪花模型",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-25",
+  "updated_at": "2026-12-27T02:11:20+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
