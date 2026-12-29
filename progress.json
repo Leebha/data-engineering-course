@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 28,
-  "current_day": 27,
-  "latest_title": "Iceberg 湖仓表格式",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-27",
-  "updated_at": "2026-12-29T02:12:12+08:00",
+  "published_lessons": 29,
+  "current_day": 28,
+  "latest_title": "Delta Lake 湖仓表格式",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-28",
+  "updated_at": "2026-12-30T02:14:00+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
