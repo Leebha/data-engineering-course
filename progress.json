@@ -1,10 +1,10 @@
 {
   "title": "数据工程专栏",
   "total_lessons": 85,
-  "published_lessons": 30,
-  "current_day": 29,
-  "latest_title": "分布式计算概念",
-  "latest_url": "https://leebha.com/data-engineering/index.html#day-29",
-  "updated_at": "2026-12-31T02:13:37+08:00",
+  "published_lessons": 31,
+  "current_day": 30,
+  "latest_title": "Spark 计算引擎",
+  "latest_url": "https://leebha.com/data-engineering/index.html#day-30",
+  "updated_at": "2027-01-01T02:08:18+08:00",
   "course_url": "https://leebha.com/data-engineering/index.html"
 }
